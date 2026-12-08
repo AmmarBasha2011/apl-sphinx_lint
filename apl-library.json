@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_lint",
+  "package": "sphinx-lint",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_lint — مكتبة sphinxlint للغة APL للغة APL",
+  "description": "مكتبة sphinxlint للغة APL. كلمات عربية للغة APL تلف حزمة sphinxlint.",
+  "entry": "sphinx_lint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-lint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_lint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_lint"
+}
